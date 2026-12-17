@@ -1,0 +1,8 @@
+--- Validation Summary ---
+Total issues: 1304
+By severity:
+  INFO: 1304
+By validator:
+  dandi: 1304
+By standard:
+  DANDI-LAYOUT: 1304
